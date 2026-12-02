@@ -1,7 +1,9 @@
 package guru.springframework.spring7di.controllers;
 
 import guru.springframework.spring7di.services.GreetingService;
+import org.springframework.stereotype.Controller;
 
+@Controller
 public class ConstructorInjectionController {
     private  final GreetingService greetingService;
 
